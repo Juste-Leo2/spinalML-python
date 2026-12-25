@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "spinalml"
+version = "0.1.4a1"
+description = "Lightweight Python runtime for running SpinalML FPGA accelerators."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "JusteLeo" },
+]
+dependencies = [
+    "numpy",
+    "pyserial",
+]
+
+[project.urls]
+Homepage = "https://github.com/Juste-Leo2/spinalML-python"
+Repository = "https://github.com/Juste-Leo2/spinalML-python"
+SpinalML = "https://github.com/Juste-Leo2/spinalML"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spinalml"]
